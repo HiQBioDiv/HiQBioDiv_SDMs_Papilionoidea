@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Phengaris arion (PHEARI) | HiQBioDiv results: Papilionoidea</title>
+  <meta name="description" content="<p>Species distribution modelling results and their post-processing for a
+HiQBioDiv taxonomic group: <strong>Papilionoidea</strong>.</p>" />
+  <meta name="generator" content="bookdown 0.48 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="Phengaris arion (PHEARI) | HiQBioDiv results: Papilionoidea" />
+  <meta property="og:type" content="book" />
+  
+  <meta property="og:description" content="<p>Species distribution modelling results and their post-processing for a
+HiQBioDiv taxonomic group: <strong>Papilionoidea</strong>.</p>" />
+  <meta name="github-repo" content="HiQBioDiv/HiQBioDiv_SDMs_Papilionoidea" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Phengaris arion (PHEARI) | HiQBioDiv results: Papilionoidea" />
+  
+  <meta name="twitter:description" content="<p>Species distribution modelling results and their post-processing for a
+HiQBioDiv taxonomic group: <strong>Papilionoidea</strong>.</p>" />
+  
+
+<meta name="author" content="Jekaterīna Butkeviča, Vita Šakele, Andris Avotins" />
+
+
+<meta name="date" content="2026-01-01" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="parmne.html"/>
+<link rel="next" href="polica.html"/>
+<script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
+<link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="libs/codefolding-lua-1.1/codefolding-lua.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+<style type="text/css">
+/* Used with Pandoc 2.11+ new --citeproc when CSL is used */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}
+</style>
+
+<link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="./">HiQBioDiv SDMs Papilionoidea</a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>About</a>
+<ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#contents-and-organisation"><i class="fa fa-check"></i>Contents and organisation</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#intended-use-and-limitations"><i class="fa fa-check"></i>Intended use and limitations</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#data-availability"><i class="fa fa-check"></i>Data availability</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#funding"><i class="fa fa-check"></i>Funding</a></li>
+</ul></li>
+<li class="chapter" data-level="1" data-path="terminology-and-acronyms.html"><a href="terminology-and-acronyms.html"><i class="fa fa-check"></i><b>1</b> Terminology and acronyms</a>
+<ul>
+<li class="chapter" data-level="" data-path="terminology-and-acronyms.html"><a href="terminology-and-acronyms.html#acronyms-and-abbreviations"><i class="fa fa-check"></i>Acronyms and abbreviations</a></li>
+<li class="chapter" data-level="" data-path="terminology-and-acronyms.html"><a href="terminology-and-acronyms.html#key-terminology"><i class="fa fa-check"></i>Key terminology</a></li>
+</ul></li>
+<li class="chapter" data-level="2" data-path="workflow.html"><a href="workflow.html"><i class="fa fa-check"></i><b>2</b> HiQBioDiv workflow</a>
+<ul>
+<li class="chapter" data-level="2.1" data-path="workflow.html"><a href="workflow.html#presences"><i class="fa fa-check"></i><b>2.1</b> Occurrence records</a></li>
+<li class="chapter" data-level="2.2" data-path="workflow.html"><a href="workflow.html#egvs"><i class="fa fa-check"></i><b>2.2</b> Ecogeographical variables</a></li>
+<li class="chapter" data-level="2.3" data-path="workflow.html"><a href="workflow.html#sdms"><i class="fa fa-check"></i><b>2.3</b> Habitat suitability modelling</a></li>
+<li class="chapter" data-level="2.4" data-path="workflow.html"><a href="workflow.html#associations"><i class="fa fa-check"></i><b>2.4</b> Associations</a></li>
+<li class="chapter" data-level="2.5" data-path="workflow.html"><a href="workflow.html#prioritisation"><i class="fa fa-check"></i><b>2.5</b> Site prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="species-accounts.html"><a href="species-accounts.html"><i class="fa fa-check"></i><b>3</b> Species accounts</a></li>
+<li class="chapter" data-level="" data-path="antcar.html"><a href="antcar.html"><i class="fa fa-check"></i><em>Anthocharis cardamines</em> (ANTCAR)</a>
+<ul>
+<li class="chapter" data-level="" data-path="antcar.html"><a href="antcar.html#model-description"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="antcar.html"><a href="antcar.html#expert-assessment-scores"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="antcar.html"><a href="antcar.html#statistical-evaluation"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="antcar.html"><a href="antcar.html#conservation-prioritisation-summary"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="antcar.html"><a href="antcar.html#model-development-history"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="antcar.html"><a href="antcar.html#habitat-suitability"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="antcar.html"><a href="antcar.html#model-thresholds"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="antcar.html"><a href="antcar.html#variable-importance"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="antcar.html"><a href="antcar.html#marginal-responses"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="antcar.html"><a href="antcar.html#habitat-and-conservation-associations"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="antcar.html"><a href="antcar.html#conservation-prioritisation"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="arglao.html"><a href="arglao.html"><i class="fa fa-check"></i><em>Argynnis laodice</em> (ARGLAO)</a>
+<ul>
+<li class="chapter" data-level="" data-path="arglao.html"><a href="arglao.html#model-description-1"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="arglao.html"><a href="arglao.html#expert-assessment-scores-1"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="arglao.html"><a href="arglao.html#statistical-evaluation-1"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="arglao.html"><a href="arglao.html#conservation-prioritisation-summary-1"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="arglao.html"><a href="arglao.html#model-development-history-1"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="arglao.html"><a href="arglao.html#habitat-suitability-1"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="arglao.html"><a href="arglao.html#model-thresholds-1"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="arglao.html"><a href="arglao.html#variable-importance-1"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="arglao.html"><a href="arglao.html#marginal-responses-1"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="arglao.html"><a href="arglao.html#habitat-and-conservation-associations-1"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="arglao.html"><a href="arglao.html#conservation-prioritisation-1"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="boldia.html"><a href="boldia.html"><i class="fa fa-check"></i><em>Boloria dia</em> (BOLDIA)</a>
+<ul>
+<li class="chapter" data-level="" data-path="boldia.html"><a href="boldia.html#model-description-2"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="boldia.html"><a href="boldia.html#expert-assessment-scores-2"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="boldia.html"><a href="boldia.html#statistical-evaluation-2"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="boldia.html"><a href="boldia.html#conservation-prioritisation-summary-2"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="boldia.html"><a href="boldia.html#model-development-history-2"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="boldia.html"><a href="boldia.html#habitat-suitability-2"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="boldia.html"><a href="boldia.html#model-thresholds-2"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="boldia.html"><a href="boldia.html#variable-importance-2"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="boldia.html"><a href="boldia.html#marginal-responses-2"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="boldia.html"><a href="boldia.html#habitat-and-conservation-associations-2"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="boldia.html"><a href="boldia.html#conservation-prioritisation-2"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="boleup.html"><a href="boleup.html"><i class="fa fa-check"></i><em>Boloria euphrosyne</em> (BOLEUP)</a>
+<ul>
+<li class="chapter" data-level="" data-path="boleup.html"><a href="boleup.html#model-description-3"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="boleup.html"><a href="boleup.html#expert-assessment-scores-3"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="boleup.html"><a href="boleup.html#statistical-evaluation-3"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="boleup.html"><a href="boleup.html#conservation-prioritisation-summary-3"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="boleup.html"><a href="boleup.html#model-development-history-3"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="boleup.html"><a href="boleup.html#habitat-suitability-3"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="boleup.html"><a href="boleup.html#model-thresholds-3"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="boleup.html"><a href="boleup.html#variable-importance-3"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="boleup.html"><a href="boleup.html#marginal-responses-3"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="boleup.html"><a href="boleup.html#habitat-and-conservation-associations-3"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="boleup.html"><a href="boleup.html#conservation-prioritisation-3"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="coeher.html"><a href="coeher.html"><i class="fa fa-check"></i><em>Coenonympha hero</em> (COEHER)</a>
+<ul>
+<li class="chapter" data-level="" data-path="coeher.html"><a href="coeher.html#model-description-4"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="coeher.html"><a href="coeher.html#expert-assessment-scores-4"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="coeher.html"><a href="coeher.html#statistical-evaluation-4"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="coeher.html"><a href="coeher.html#conservation-prioritisation-summary-4"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="coeher.html"><a href="coeher.html#model-development-history-4"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="coeher.html"><a href="coeher.html#habitat-suitability-4"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="coeher.html"><a href="coeher.html#model-thresholds-4"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="coeher.html"><a href="coeher.html#variable-importance-4"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="coeher.html"><a href="coeher.html#marginal-responses-4"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="coeher.html"><a href="coeher.html#habitat-and-conservation-associations-4"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="coeher.html"><a href="coeher.html#conservation-prioritisation-4"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="coepam.html"><a href="coepam.html"><i class="fa fa-check"></i><em>Coenonympha pamphilus</em> (COEPAM)</a>
+<ul>
+<li class="chapter" data-level="" data-path="coepam.html"><a href="coepam.html#model-description-5"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="coepam.html"><a href="coepam.html#expert-assessment-scores-5"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="coepam.html"><a href="coepam.html#statistical-evaluation-5"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="coepam.html"><a href="coepam.html#conservation-prioritisation-summary-5"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="coepam.html"><a href="coepam.html#model-development-history-5"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="coepam.html"><a href="coepam.html#habitat-suitability-5"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="coepam.html"><a href="coepam.html#model-thresholds-5"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="coepam.html"><a href="coepam.html#variable-importance-5"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="coepam.html"><a href="coepam.html#marginal-responses-5"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="coepam.html"><a href="coepam.html#habitat-and-conservation-associations-5"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="coepam.html"><a href="coepam.html#conservation-prioritisation-5"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="coetul.html"><a href="coetul.html"><i class="fa fa-check"></i><em>Coenonympha tullia</em> (COETUL)</a>
+<ul>
+<li class="chapter" data-level="" data-path="coetul.html"><a href="coetul.html#model-description-6"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="coetul.html"><a href="coetul.html#expert-assessment-scores-6"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="coetul.html"><a href="coetul.html#statistical-evaluation-6"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="coetul.html"><a href="coetul.html#conservation-prioritisation-summary-6"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="coetul.html"><a href="coetul.html#model-development-history-6"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="coetul.html"><a href="coetul.html#habitat-suitability-6"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="coetul.html"><a href="coetul.html#model-thresholds-6"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="coetul.html"><a href="coetul.html#variable-importance-6"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="coetul.html"><a href="coetul.html#marginal-responses-6"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="coetul.html"><a href="coetul.html#habitat-and-conservation-associations-6"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="coetul.html"><a href="coetul.html#conservation-prioritisation-6"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="cupmin.html"><a href="cupmin.html"><i class="fa fa-check"></i><em>Cupido minimus</em> (CUPMIN)</a>
+<ul>
+<li class="chapter" data-level="" data-path="cupmin.html"><a href="cupmin.html#model-description-7"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="cupmin.html"><a href="cupmin.html#expert-assessment-scores-7"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="cupmin.html"><a href="cupmin.html#statistical-evaluation-7"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="cupmin.html"><a href="cupmin.html#conservation-prioritisation-summary-7"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="cupmin.html"><a href="cupmin.html#model-development-history-7"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="cupmin.html"><a href="cupmin.html#habitat-suitability-7"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="cupmin.html"><a href="cupmin.html#model-thresholds-7"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="cupmin.html"><a href="cupmin.html#variable-importance-7"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="cupmin.html"><a href="cupmin.html#marginal-responses-7"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="cupmin.html"><a href="cupmin.html#habitat-and-conservation-associations-7"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="cupmin.html"><a href="cupmin.html#conservation-prioritisation-7"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="cyasem.html"><a href="cyasem.html"><i class="fa fa-check"></i><em>Cyaniris semiargus</em> (CYASEM)</a>
+<ul>
+<li class="chapter" data-level="" data-path="cyasem.html"><a href="cyasem.html#model-description-8"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="cyasem.html"><a href="cyasem.html#expert-assessment-scores-8"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="cyasem.html"><a href="cyasem.html#statistical-evaluation-8"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="cyasem.html"><a href="cyasem.html#conservation-prioritisation-summary-8"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="cyasem.html"><a href="cyasem.html#model-development-history-8"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="cyasem.html"><a href="cyasem.html#habitat-suitability-8"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="cyasem.html"><a href="cyasem.html#model-thresholds-8"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="cyasem.html"><a href="cyasem.html#variable-importance-8"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="cyasem.html"><a href="cyasem.html#marginal-responses-8"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="cyasem.html"><a href="cyasem.html#habitat-and-conservation-associations-8"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="cyasem.html"><a href="cyasem.html#conservation-prioritisation-8"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="erelig.html"><a href="erelig.html"><i class="fa fa-check"></i><em>Erebia ligea</em> (ERELIG)</a>
+<ul>
+<li class="chapter" data-level="" data-path="erelig.html"><a href="erelig.html#model-description-9"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="erelig.html"><a href="erelig.html#expert-assessment-scores-9"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="erelig.html"><a href="erelig.html#statistical-evaluation-9"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="erelig.html"><a href="erelig.html#conservation-prioritisation-summary-9"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="erelig.html"><a href="erelig.html#model-development-history-9"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="erelig.html"><a href="erelig.html#habitat-suitability-9"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="erelig.html"><a href="erelig.html#model-thresholds-9"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="erelig.html"><a href="erelig.html#variable-importance-9"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="erelig.html"><a href="erelig.html#marginal-responses-9"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="erelig.html"><a href="erelig.html#habitat-and-conservation-associations-9"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="erelig.html"><a href="erelig.html#conservation-prioritisation-9"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="eupaur.html"><a href="eupaur.html"><i class="fa fa-check"></i><em>Euphydryas aurinia</em> (EUPAUR)</a>
+<ul>
+<li class="chapter" data-level="" data-path="eupaur.html"><a href="eupaur.html#model-description-10"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="eupaur.html"><a href="eupaur.html#expert-assessment-scores-10"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="eupaur.html"><a href="eupaur.html#statistical-evaluation-10"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="eupaur.html"><a href="eupaur.html#conservation-prioritisation-summary-10"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="eupaur.html"><a href="eupaur.html#model-development-history-10"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="eupaur.html"><a href="eupaur.html#habitat-suitability-10"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="eupaur.html"><a href="eupaur.html#model-thresholds-10"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="eupaur.html"><a href="eupaur.html#variable-importance-10"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="eupaur.html"><a href="eupaur.html#marginal-responses-10"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="eupaur.html"><a href="eupaur.html#habitat-and-conservation-associations-10"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="eupaur.html"><a href="eupaur.html#conservation-prioritisation-10"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="eupmat.html"><a href="eupmat.html"><i class="fa fa-check"></i><em>Euphydryas maturna</em> (EUPMAT)</a>
+<ul>
+<li class="chapter" data-level="" data-path="eupmat.html"><a href="eupmat.html#model-description-11"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="eupmat.html"><a href="eupmat.html#expert-assessment-scores-11"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="eupmat.html"><a href="eupmat.html#statistical-evaluation-11"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="eupmat.html"><a href="eupmat.html#conservation-prioritisation-summary-11"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="eupmat.html"><a href="eupmat.html#model-development-history-11"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="eupmat.html"><a href="eupmat.html#habitat-suitability-11"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="eupmat.html"><a href="eupmat.html#model-thresholds-11"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="eupmat.html"><a href="eupmat.html#variable-importance-11"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="eupmat.html"><a href="eupmat.html#marginal-responses-11"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="eupmat.html"><a href="eupmat.html#habitat-and-conservation-associations-11"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="eupmat.html"><a href="eupmat.html#conservation-prioritisation-11"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="lasmeg.html"><a href="lasmeg.html"><i class="fa fa-check"></i><em>Lasiommata megera</em> (LASMEG)</a>
+<ul>
+<li class="chapter" data-level="" data-path="lasmeg.html"><a href="lasmeg.html#model-description-12"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="lasmeg.html"><a href="lasmeg.html#expert-assessment-scores-12"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="lasmeg.html"><a href="lasmeg.html#statistical-evaluation-12"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="lasmeg.html"><a href="lasmeg.html#conservation-prioritisation-summary-12"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="lasmeg.html"><a href="lasmeg.html#model-development-history-12"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="lasmeg.html"><a href="lasmeg.html#habitat-suitability-12"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="lasmeg.html"><a href="lasmeg.html#model-thresholds-12"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="lasmeg.html"><a href="lasmeg.html#variable-importance-12"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="lasmeg.html"><a href="lasmeg.html#marginal-responses-12"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="lasmeg.html"><a href="lasmeg.html#habitat-and-conservation-associations-12"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="lasmeg.html"><a href="lasmeg.html#conservation-prioritisation-12"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="lopach.html"><a href="lopach.html"><i class="fa fa-check"></i><em>Lopinga achine</em> (LOPACH)</a>
+<ul>
+<li class="chapter" data-level="" data-path="lopach.html"><a href="lopach.html#model-description-13"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="lopach.html"><a href="lopach.html#expert-assessment-scores-13"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="lopach.html"><a href="lopach.html#statistical-evaluation-13"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="lopach.html"><a href="lopach.html#conservation-prioritisation-summary-13"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="lopach.html"><a href="lopach.html#model-development-history-13"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="lopach.html"><a href="lopach.html#habitat-suitability-13"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="lopach.html"><a href="lopach.html#model-thresholds-13"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="lopach.html"><a href="lopach.html#variable-importance-13"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="lopach.html"><a href="lopach.html#marginal-responses-13"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="lopach.html"><a href="lopach.html#habitat-and-conservation-associations-13"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="lopach.html"><a href="lopach.html#conservation-prioritisation-13"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="lycdis.html"><a href="lycdis.html"><i class="fa fa-check"></i><em>Lycaena dispar</em> (LYCDIS)</a>
+<ul>
+<li class="chapter" data-level="" data-path="lycdis.html"><a href="lycdis.html#model-description-14"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="lycdis.html"><a href="lycdis.html#expert-assessment-scores-14"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="lycdis.html"><a href="lycdis.html#statistical-evaluation-14"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="lycdis.html"><a href="lycdis.html#conservation-prioritisation-summary-14"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="lycdis.html"><a href="lycdis.html#model-development-history-14"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="lycdis.html"><a href="lycdis.html#habitat-suitability-14"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="lycdis.html"><a href="lycdis.html#model-thresholds-14"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="lycdis.html"><a href="lycdis.html#variable-importance-14"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="lycdis.html"><a href="lycdis.html#marginal-responses-14"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="lycdis.html"><a href="lycdis.html#habitat-and-conservation-associations-14"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="lycdis.html"><a href="lycdis.html#conservation-prioritisation-14"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="lycphl.html"><a href="lycphl.html"><i class="fa fa-check"></i><em>Lycaena phlaeas</em> (LYCPHL)</a>
+<ul>
+<li class="chapter" data-level="" data-path="lycphl.html"><a href="lycphl.html#model-description-15"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="lycphl.html"><a href="lycphl.html#expert-assessment-scores-15"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="lycphl.html"><a href="lycphl.html#statistical-evaluation-15"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="lycphl.html"><a href="lycphl.html#conservation-prioritisation-summary-15"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="lycphl.html"><a href="lycphl.html#model-development-history-15"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="lycphl.html"><a href="lycphl.html#habitat-suitability-15"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="lycphl.html"><a href="lycphl.html#model-thresholds-15"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="lycphl.html"><a href="lycphl.html#variable-importance-15"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="lycphl.html"><a href="lycphl.html#marginal-responses-15"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="lycphl.html"><a href="lycphl.html#habitat-and-conservation-associations-15"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="lycphl.html"><a href="lycphl.html#conservation-prioritisation-15"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="manjur.html"><a href="manjur.html"><i class="fa fa-check"></i><em>Maniola jurtina</em> (MANJUR)</a>
+<ul>
+<li class="chapter" data-level="" data-path="manjur.html"><a href="manjur.html#model-description-16"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="manjur.html"><a href="manjur.html#expert-assessment-scores-16"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="manjur.html"><a href="manjur.html#statistical-evaluation-16"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="manjur.html"><a href="manjur.html#conservation-prioritisation-summary-16"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="manjur.html"><a href="manjur.html#model-development-history-16"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="manjur.html"><a href="manjur.html#habitat-suitability-16"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="manjur.html"><a href="manjur.html#model-thresholds-16"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="manjur.html"><a href="manjur.html#variable-importance-16"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="manjur.html"><a href="manjur.html#marginal-responses-16"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="manjur.html"><a href="manjur.html#habitat-and-conservation-associations-16"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="manjur.html"><a href="manjur.html#conservation-prioritisation-16"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="melpho.html"><a href="melpho.html"><i class="fa fa-check"></i><em>Melitaea phoebe</em> (MELPHO)</a>
+<ul>
+<li class="chapter" data-level="" data-path="melpho.html"><a href="melpho.html#model-description-17"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="melpho.html"><a href="melpho.html#expert-assessment-scores-17"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="melpho.html"><a href="melpho.html#statistical-evaluation-17"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="melpho.html"><a href="melpho.html#conservation-prioritisation-summary-17"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="melpho.html"><a href="melpho.html#model-development-history-17"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="melpho.html"><a href="melpho.html#habitat-suitability-17"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="melpho.html"><a href="melpho.html#model-thresholds-17"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="melpho.html"><a href="melpho.html#variable-importance-17"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="melpho.html"><a href="melpho.html#marginal-responses-17"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="melpho.html"><a href="melpho.html#habitat-and-conservation-associations-17"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="melpho.html"><a href="melpho.html#conservation-prioritisation-17"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="ochsyl.html"><a href="ochsyl.html"><i class="fa fa-check"></i><em>Ochlodes sylvanus</em> (OCHSYL)</a>
+<ul>
+<li class="chapter" data-level="" data-path="ochsyl.html"><a href="ochsyl.html#model-description-18"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="ochsyl.html"><a href="ochsyl.html#expert-assessment-scores-18"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="ochsyl.html"><a href="ochsyl.html#statistical-evaluation-18"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="ochsyl.html"><a href="ochsyl.html#conservation-prioritisation-summary-18"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="ochsyl.html"><a href="ochsyl.html#model-development-history-18"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="ochsyl.html"><a href="ochsyl.html#habitat-suitability-18"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="ochsyl.html"><a href="ochsyl.html#model-thresholds-18"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="ochsyl.html"><a href="ochsyl.html#variable-importance-18"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="ochsyl.html"><a href="ochsyl.html#marginal-responses-18"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="ochsyl.html"><a href="ochsyl.html#habitat-and-conservation-associations-18"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="ochsyl.html"><a href="ochsyl.html#conservation-prioritisation-18"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="papmac.html"><a href="papmac.html"><i class="fa fa-check"></i><em>Papilio machaon</em> (PAPMAC)</a>
+<ul>
+<li class="chapter" data-level="" data-path="papmac.html"><a href="papmac.html#model-description-19"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="papmac.html"><a href="papmac.html#expert-assessment-scores-19"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="papmac.html"><a href="papmac.html#statistical-evaluation-19"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="papmac.html"><a href="papmac.html#conservation-prioritisation-summary-19"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="papmac.html"><a href="papmac.html#model-development-history-19"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="papmac.html"><a href="papmac.html#habitat-suitability-19"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="papmac.html"><a href="papmac.html#model-thresholds-19"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="papmac.html"><a href="papmac.html#variable-importance-19"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="papmac.html"><a href="papmac.html#marginal-responses-19"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="papmac.html"><a href="papmac.html#habitat-and-conservation-associations-19"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="papmac.html"><a href="papmac.html#conservation-prioritisation-19"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="parmne.html"><a href="parmne.html"><i class="fa fa-check"></i><em>Parnassius mnemosyne</em> (PARMNE)</a>
+<ul>
+<li class="chapter" data-level="" data-path="parmne.html"><a href="parmne.html#model-description-20"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="parmne.html"><a href="parmne.html#expert-assessment-scores-20"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="parmne.html"><a href="parmne.html#statistical-evaluation-20"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="parmne.html"><a href="parmne.html#conservation-prioritisation-summary-20"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="parmne.html"><a href="parmne.html#model-development-history-20"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="parmne.html"><a href="parmne.html#habitat-suitability-20"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="parmne.html"><a href="parmne.html#model-thresholds-20"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="parmne.html"><a href="parmne.html#variable-importance-20"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="parmne.html"><a href="parmne.html#marginal-responses-20"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="parmne.html"><a href="parmne.html#habitat-and-conservation-associations-20"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="parmne.html"><a href="parmne.html#conservation-prioritisation-20"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="pheari.html"><a href="pheari.html"><i class="fa fa-check"></i><em>Phengaris arion</em> (PHEARI)</a>
+<ul>
+<li class="chapter" data-level="" data-path="pheari.html"><a href="pheari.html#model-description-21"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="pheari.html"><a href="pheari.html#expert-assessment-scores-21"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="pheari.html"><a href="pheari.html#statistical-evaluation-21"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="pheari.html"><a href="pheari.html#conservation-prioritisation-summary-21"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="pheari.html"><a href="pheari.html#model-development-history-21"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="pheari.html"><a href="pheari.html#habitat-suitability-21"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="pheari.html"><a href="pheari.html#model-thresholds-21"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="pheari.html"><a href="pheari.html#variable-importance-21"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="pheari.html"><a href="pheari.html#marginal-responses-21"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="pheari.html"><a href="pheari.html#habitat-and-conservation-associations-21"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="pheari.html"><a href="pheari.html#conservation-prioritisation-21"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="polica.html"><a href="polica.html"><i class="fa fa-check"></i><em>Polyommatus icarus</em> (POLICA)</a>
+<ul>
+<li class="chapter" data-level="" data-path="polica.html"><a href="polica.html#model-description-22"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="polica.html"><a href="polica.html#expert-assessment-scores-22"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="polica.html"><a href="polica.html#statistical-evaluation-22"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="polica.html"><a href="polica.html#conservation-prioritisation-summary-22"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="polica.html"><a href="polica.html#model-development-history-22"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="polica.html"><a href="polica.html#habitat-suitability-22"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="polica.html"><a href="polica.html#model-thresholds-22"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="polica.html"><a href="polica.html#variable-importance-22"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="polica.html"><a href="polica.html#marginal-responses-22"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="polica.html"><a href="polica.html#habitat-and-conservation-associations-22"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="polica.html"><a href="polica.html#conservation-prioritisation-22"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="pyralv.html"><a href="pyralv.html"><i class="fa fa-check"></i><em>Pyrgus alveus</em> (PYRALV)</a>
+<ul>
+<li class="chapter" data-level="" data-path="pyralv.html"><a href="pyralv.html#model-description-23"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="pyralv.html"><a href="pyralv.html#expert-assessment-scores-23"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="pyralv.html"><a href="pyralv.html#statistical-evaluation-23"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="pyralv.html"><a href="pyralv.html#conservation-prioritisation-summary-23"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="pyralv.html"><a href="pyralv.html#model-development-history-23"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="pyralv.html"><a href="pyralv.html#habitat-suitability-23"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="pyralv.html"><a href="pyralv.html#model-thresholds-23"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="pyralv.html"><a href="pyralv.html#variable-importance-23"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="pyralv.html"><a href="pyralv.html#marginal-responses-23"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="pyralv.html"><a href="pyralv.html#habitat-and-conservation-associations-23"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="pyralv.html"><a href="pyralv.html#conservation-prioritisation-23"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="references.html"><a href="references.html"><i class="fa fa-check"></i>References</a></li>
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">HiQBioDiv results: Papilionoidea</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="pheari" class="section level1 unnumbered hasAnchor">
+<h1><em>Phengaris arion</em> (PHEARI)<a href="pheari.html#pheari" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<div id="model-description-21" class="section level3 unnumbered hasAnchor">
+<h3>Model description<a href="pheari.html#model-description-21" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>Occurrence and background data were used for model training with four block spatial cross-validation; no independent test split was used. Sampling-bias/background treatment: <strong>Phenology Weighted Target Group</strong>. Accumulated LULC change within the 1 ha analysis cell was not used for observation filtering; accumulated LULC change within the home-range radius around the analysis cell was not used for observation filtering.</p>
+<p>The final data set contained <strong>33</strong> presence records: <strong>33</strong> for training with four spatial block cross-validation. Training background contained <strong>40000</strong> locations.</p>
+</div>
+<div id="expert-assessment-scores-21" class="section level3 unnumbered hasAnchor">
+<h3>Expert assessment scores<a href="pheari.html#expert-assessment-scores-21" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<ul>
+<li><strong>Marginal responses and variable importance score:</strong> 2 (limited ecological interpretability)</li>
+<li><strong>Map score:</strong> 3 (moderate agreement with known distribution)</li>
+<li><strong>Applicability score:</strong> 2 (limited applicability)</li>
+</ul>
+<!-- BEGIN USER:expert_evaluation -->
+<!-- END USER:expert_evaluation -->
+</div>
+<div id="statistical-evaluation-21" class="section level3 unnumbered hasAnchor">
+<h3>Statistical evaluation<a href="pheari.html#statistical-evaluation-21" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>The final model had a training TSS of <strong>0.846</strong>, with a training-derived cloglog threshold of <strong>0.205</strong>. Combined training AUC was <strong>0.972</strong>.</p>
+<div id="spatial-cross-validation-21" class="section level4 unnumbered hasAnchor">
+<h4>Spatial cross-validation<a href="pheari.html#spatial-cross-validation-21" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<ul>
+<li><strong>AUC:</strong> 0.9452 ± 0.0448; null models: 0.6176 ± 0.0786; z = 4.1679, p &lt; 0.001</li>
+<li><strong>CBI:</strong> 0.7872 ± 0.1086; null models: 0.0918 ± 0.2074; z = 3.3531, p &lt; 0.001</li>
+<li><strong>OR10:</strong> 0.1806 ± 0.2373; null models: 0.139 ± 0.1161; z = 0.3578, p = 0.64</li>
+<li><strong>ORMTP:</strong> 0.125 ± 0.25; null models: 0.0668 ± 0.084; z = 0.6935, p = 0.756</li>
+</ul>
+</div>
+</div>
+<div id="conservation-prioritisation-summary-21" class="section level3 unnumbered hasAnchor">
+<h3>Conservation prioritisation summary<a href="pheari.html#conservation-prioritisation-summary-21" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>The primary priority area covers <strong>0.9%</strong> of Latvia and contains <strong>27.5%</strong> of the summed habitat suitability (apparent population proxy).</p>
+<p>The broader high importance area covers <strong>3.8%</strong> of Latvia and contains <strong>59.4%</strong> of the summed habitat suitability.</p>
+<p>For comparison, the area classified as suitable using the maximum training sensitivity plus specificity habitat suitability threshold contains <strong>59.5%</strong> of the apparent population.</p>
+</div>
+<div id="model-development-history-21" class="section level3 unnumbered hasAnchor">
+<h3>Model development history<a href="pheari.html#model-development-history-21" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<!-- BEGIN USER:version_evolution -->
+<p>Describe model-version changes here. R chunks may be included in this block.</p>
+<!-- END USER:version_evolution -->
+</div>
+<div id="habitat-suitability-21" class="section level2 unnumbered hasAnchor">
+<h2>Habitat suitability<a href="pheari.html#habitat-suitability-21" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p><img src="results/PHEARI_cv_v3b1/PicHSmap_PHEARI.png" style="width:100.0%" /></p>
+<p>Predicted continuous habitat suitability across Latvia. The warmer the colour, the higher is the predicted habitat suitability. Value in the middle of the legend corresponds to the maximum training sensitivity plus specificity threshold. For full-resolution results, refer to the <a href="https://doi.org/10.5281/zenodo.25009710">repository</a> or the <a href="https://hiqbiodiv.github.io/HiQBioDiv_SDMs_Papilionoidea/">online document</a>.</p>
+</div>
+<div id="model-thresholds-21" class="section level2 unnumbered hasAnchor">
+<h2>Model thresholds<a href="pheari.html#model-thresholds-21" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Alternative threshold selection criteria for converting continuous habitat suitability predictions into binary representations of suitable and unsuitable habitat.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left;">
+Threshold
+</th>
+<th style="text-align:right;">
+Cloglog value
+</th>
+<th style="text-align:right;">
+Fractional predicted area
+</th>
+<th style="text-align:right;">
+Training omission rate
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+Minimum training presence
+</td>
+<td style="text-align:right;">
+0.0459173
+</td>
+<td style="text-align:right;">
+0.2307462
+</td>
+<td style="text-align:right;">
+0.0000000
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Equal training sensitivity and specificity
+</td>
+<td style="text-align:right;">
+0.2115159
+</td>
+<td style="text-align:right;">
+0.0909045
+</td>
+<td style="text-align:right;">
+0.0909091
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Maximum training sensitivity plus specificity
+</td>
+<td style="text-align:right;">
+0.2046733
+</td>
+<td style="text-align:right;">
+0.0933527
+</td>
+<td style="text-align:right;">
+0.0606061
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Minimum training presence (MTP)</strong> retains all training occurrences. <strong>Equal sensitivity and specificity (ESS)</strong> minimises the difference between sensitivity and specificity. <strong>Maximum sensitivity plus specificity (MSS)</strong> maximises the sum of sensitivity and specificity. <strong>Cloglog value</strong> indicates the continuous habitat suitability threshold. <strong>Fractional predicted area</strong> represents the proportion of training background locations classified as suitable. <strong>Training omission rate</strong> represents the proportion of training occurrences classified as unsuitable.</p>
+</div>
+<div id="variable-importance-21" class="section level2 unnumbered hasAnchor">
+<h2>Variable importance<a href="pheari.html#variable-importance-21" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p><img src="results/PHEARI_cv_v3b1/PicVarImpVIFs_PHEARI.png" style="width:100.0%" /></p>
+<p>Importance (mean and standard deviation from 99 permutations, on the x-axis) of the ecogeographical variables (first y-axis, left side), and their variance inflation factor values (second y-axis, right side). For full-resolution results, refer to the <a href="https://doi.org/10.5281/zenodo.25009710">repository</a> or the <a href="https://hiqbiodiv.github.io/HiQBioDiv_SDMs_Papilionoidea/">online document</a>.</p>
+</div>
+<div id="marginal-responses-21" class="section level2 unnumbered hasAnchor">
+<h2>Marginal responses<a href="pheari.html#marginal-responses-21" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p><img src="results/PHEARI_cv_v3b1/PicMargResp_PHEARI.png" style="width:100.0%" /></p>
+<p>Marginalised for arithmetic mean response curves illustrating the effect of each ecogeographical variable on the habitat suitability when all the other variables have their arithmetic mean values. The y-axis shows the predicted habitat suitability (cloglog-transformed), while the x-axis shows the standardised (centred and scaled) value of the ecogeographical variable. Dots at a value of 1 on the y-axis illustrate presence locations in the environment (on the x-axis), while dots at a value of 0 illustrate background locations used in modelling. For full-resolution results, refer to the <a href="https://doi.org/10.5281/zenodo.25009710">repository</a> or the <a href="https://hiqbiodiv.github.io/HiQBioDiv_SDMs_Papilionoidea/">online document</a>.</p>
+</div>
+<div id="habitat-and-conservation-associations-21" class="section level2 unnumbered hasAnchor">
+<h2>Habitat and conservation associations<a href="pheari.html#habitat-and-conservation-associations-21" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p><img src="results/PHEARI_cv_v3b1/PicAssoc_PHEARI.png" style="width:100.0%" /></p>
+<p>Associations between predicted suitability and: (A) land use/land cover classes, (B) Natura 2000 status, (C) stratified EU protected habitat classes, (D) conservation regime, and (E) EU protected habitats. The y-axis (in panels A, B, C, and D, but x-axis in panel E) show continuous relative suitability index (derivative of Manly’s index of preference). Colours in (C) and (E) correspond to stratified EU protected habitat classes. For classifications composed of multiple individual polygons, polygon-level indices were additionally calculated to show within-category variation. The figures therefore combine category-level estimates (black points) with the distributions of polygon-level values (boxplots, where applicable, grey dots are outliers). Labels above and below the panels (where applicable) report, respectively, the percentage of total predicted suitability and the percentage of mapped area represented by each category. For full-resolution results, refer to the <a href="https://doi.org/10.5281/zenodo.25009710">repository</a> or the <a href="https://hiqbiodiv.github.io/HiQBioDiv_SDMs_Papilionoidea/">online document</a>.</p>
+</div>
+<div id="conservation-prioritisation-21" class="section level2 unnumbered hasAnchor">
+<h2>Conservation prioritisation<a href="pheari.html#conservation-prioritisation-21" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p><img src="results/PHEARI_cv_v3b1/PicPrior_PHEARI.png" style="width:85.0%" /></p>
+<p>Single-species conservation prioritisation focusing on maximisation of core area protection (CAZMAX) while accounting for site connectivity: (A) relative site rank; (B) relationship between apparent-population and extinction-risk curves with a simplified classification, spatially demonstrated in the bottom row; (C) spatial distribution of the proposed classification of site-prioritisation results. For full-resolution results, refer to the <a href="https://doi.org/10.5281/zenodo.25009710">repository</a> or the <a href="https://hiqbiodiv.github.io/HiQBioDiv_SDMs_Papilionoidea/">online document</a>.</p>
+
+</div>
+</div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="parmne.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="polica.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+  "sharing": {
+    "github": false,
+    "facebook": false,
+    "twitter": false,
+    "linkedin": false,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": "https://github.com/HiQBioDiv/HiQBioDiv_SDMs_Papilionoidea/edit/main/book/species/PHEARI.Rmd",
+    "text": "Edit"
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": null,
+    "text": null
+  },
+  "download": ["HiQBioDiv-SDMs.pdf"],
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "section",
+    "scroll_highlight": true
+  }
+});
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    var src = "true";
+    if (src === "" || src === "true") src = "https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/latest.js?config=TeX-MML-AM_CHTML";
+    if (location.protocol !== "file:")
+      if (/^https?:/.test(src))
+        src = src.replace(/^https?:/, '');
+    script.src = src;
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+</body>
+
+</html>
